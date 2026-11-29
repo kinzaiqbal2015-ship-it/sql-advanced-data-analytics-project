@@ -1,8 +1,6 @@
 # sql-advanced-data-analytics-project
 Advanced SQL Server analytics project covering sales trends, cumulative analysis, product performance, customer segmentation, and business reporting using CTEs, window functions, and SQL views.
-# SQL Advanced Data Analytics
 
-A Microsoft SQL Server project focused on exploring sales performance, identifying customer and product trends, segmenting business data, and building reusable analytical reporting views.
 
 ## Project Overview
 
